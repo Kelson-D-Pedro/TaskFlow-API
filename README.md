@@ -79,15 +79,15 @@ Este projecto não pretende inovar no domínio do problema, mas sim demonstrar e
 - Node.js
 - NestJS / Express
 - TypeScript
-- PostgreSQL / MySQL
-- Prisma / TypeORM
+- PostgreSQL
+- Prisma
 - Docker
 
 ## ⚙️ Setup
 
 ```bash
 # Clonar repositório
-git clone https://github.com/teu-username/taskflow-api.git
+git clone https://github.com/Kelson-D-Pedro/taskflow-api.git
 
 # Instalar dependências
 npm install
