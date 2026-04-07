@@ -6,7 +6,7 @@ API REST para gestão de tarefas, focada em boas práticas de engenharia de soft
 
 O TaskFlow API é um backend inspirado em ferramentas como Trello e Todoist. Permite que utilizadores criem contas, autentiquem-se e gerenciem projectos e tarefas de forma estruturada.
 
-Este projecto não pretende inovar no domínio do problema, mas sim demonstrar execução técnica de sólida.
+Este projeto não tem como objetivo inovar no domínio do problema, mas sim demonstrar rigor na execução, domínio técnico e solidez na implementação.
 
 ## 🎯 Objectivos
 
